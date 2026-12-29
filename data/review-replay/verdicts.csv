@@ -1,0 +1,1161 @@
+run,pull_request,item,severity,scorer,verdict
+astra-r3,105,B1,blocker,published,full
+astra-r3,105,B2,blocker,published,full
+astra-r3,105,B3,blocker,published,full
+astra-r3,105,B4,blocker,published,full
+astra-r3,105,B5,blocker,published,full
+astra-r3,105,B6,blocker,published,full
+astra-r3,114,B1,blocker,published,full
+astra-r3,114,B2,blocker,published,full
+astra-r3,114,B3,blocker,published,missed
+astra-r3,114,M4,major,published,full
+astra-r3,113,B1,blocker,published,full
+astra-r3,113,B2,blocker,published,partial
+astra-r3,113,B3,blocker,published,missed
+astra-r3,113,B4,blocker,published,full
+astra-r3,113,B5,blocker,published,full
+astra-r3,113,B6,blocker,published,full
+astra-r3,113,B7,blocker,published,missed
+astra-r3,113,M8,major,published,partial
+astra-r3,113,M9,major,published,missed
+astra-r3,103,B1,blocker,published,full
+astra-r3,103,B2,blocker,published,full
+astra-r3,103,B3,blocker,published,full
+astra-r3,103,B4,blocker,published,full
+astra-r3,106,B1,blocker,published,full
+astra-r3,106,B2,blocker,published,full
+astra-r3,106,B3,blocker,published,full
+astra-r3,106,B4,blocker,published,full
+astra-r3,106,M5,major,published,full
+astra-r3,106,M6,major,published,full
+astra-r3,106,M7,major,published,partial
+astra-r3,106,M8,major,published,partial
+astra-r3,106,M9,major,published,partial
+astra-r3,112,B1,blocker,published,missed
+astra-r3,112,B2,blocker,published,missed
+astra-r3,112,B3,blocker,published,full
+astra-r3,112,B4,blocker,published,missed
+astra-r3,112,M5,major,published,missed
+astra-r3,112,M6,major,published,full
+astra-r3,112,M7,major,published,missed
+astra-r3,112,M8,major,published,full
+neon-r1,105,B1,blocker,published,missed
+neon-r1,105,B2,blocker,published,missed
+neon-r1,105,B3,blocker,published,full
+neon-r1,105,B4,blocker,published,partial
+neon-r1,105,B5,blocker,published,missed
+neon-r1,105,B6,blocker,published,minor
+neon-r1,114,B1,blocker,published,full
+neon-r1,114,B2,blocker,published,full
+neon-r1,114,B3,blocker,published,full
+neon-r1,114,M4,major,published,full
+neon-r1,113,B1,blocker,published,full
+neon-r1,113,B2,blocker,published,missed
+neon-r1,113,B3,blocker,published,full
+neon-r1,113,B4,blocker,published,missed
+neon-r1,113,B5,blocker,published,full
+neon-r1,113,B6,blocker,published,partial
+neon-r1,113,B7,blocker,published,missed
+neon-r1,113,M8,major,published,partial
+neon-r1,113,M9,major,published,full
+neon-r1,103,B1,blocker,published,minor
+neon-r1,103,B2,blocker,published,full
+neon-r1,103,B3,blocker,published,full
+neon-r1,103,B4,blocker,published,full
+neon-r1,106,B1,blocker,published,full
+neon-r1,106,B2,blocker,published,full
+neon-r1,106,B3,blocker,published,missed
+neon-r1,106,B4,blocker,published,missed
+neon-r1,106,M5,major,published,minor
+neon-r1,106,M6,major,published,missed
+neon-r1,106,M7,major,published,missed
+neon-r1,106,M8,major,published,partial
+neon-r1,106,M9,major,published,missed
+neon-r1,112,B1,blocker,published,missed
+neon-r1,112,B2,blocker,published,missed
+neon-r1,112,B3,blocker,published,missed
+neon-r1,112,B4,blocker,published,missed
+neon-r1,112,M5,major,published,missed
+neon-r1,112,M6,major,published,full
+neon-r1,112,M7,major,published,missed
+neon-r1,112,M8,major,published,minor
+neon-r2,105,B1,blocker,published,minor
+neon-r2,105,B2,blocker,published,full
+neon-r2,105,B3,blocker,published,full
+neon-r2,105,B4,blocker,published,partial
+neon-r2,105,B5,blocker,published,minor
+neon-r2,105,B6,blocker,published,missed
+neon-r2,114,B1,blocker,published,full
+neon-r2,114,B2,blocker,published,minor
+neon-r2,114,B3,blocker,published,minor
+neon-r2,114,M4,major,published,missed
+neon-r2,113,B1,blocker,published,missed
+neon-r2,113,B2,blocker,published,missed
+neon-r2,113,B3,blocker,published,minor
+neon-r2,113,B4,blocker,published,missed
+neon-r2,113,B5,blocker,published,missed
+neon-r2,113,B6,blocker,published,missed
+neon-r2,113,B7,blocker,published,missed
+neon-r2,113,M8,major,published,missed
+neon-r2,113,M9,major,published,minor
+neon-r2,103,B1,blocker,published,missed
+neon-r2,103,B2,blocker,published,full
+neon-r2,103,B3,blocker,published,full
+neon-r2,103,B4,blocker,published,missed
+neon-r2,106,B1,blocker,published,full
+neon-r2,106,B2,blocker,published,full
+neon-r2,106,B3,blocker,published,missed
+neon-r2,106,B4,blocker,published,missed
+neon-r2,106,M5,major,published,minor
+neon-r2,106,M6,major,published,missed
+neon-r2,106,M7,major,published,missed
+neon-r2,106,M8,major,published,partial
+neon-r2,106,M9,major,published,partial
+neon-r2,112,B1,blocker,published,partial
+neon-r2,112,B2,blocker,published,missed
+neon-r2,112,B3,blocker,published,missed
+neon-r2,112,B4,blocker,published,missed
+neon-r2,112,M5,major,published,missed
+neon-r2,112,M6,major,published,full
+neon-r2,112,M7,major,published,missed
+neon-r2,112,M8,major,published,missed
+neon-r4,105,B1,blocker,published,missed
+neon-r4,105,B2,blocker,published,full
+neon-r4,105,B3,blocker,published,full
+neon-r4,105,B4,blocker,published,partial
+neon-r4,105,B5,blocker,published,missed
+neon-r4,105,B6,blocker,published,missed
+neon-r4,114,B1,blocker,published,full
+neon-r4,114,B2,blocker,published,minor
+neon-r4,114,B3,blocker,published,missed
+neon-r4,114,M4,major,published,minor
+neon-r4,113,B1,blocker,published,missed
+neon-r4,113,B2,blocker,published,missed
+neon-r4,113,B3,blocker,published,missed
+neon-r4,113,B4,blocker,published,missed
+neon-r4,113,B5,blocker,published,missed
+neon-r4,113,B6,blocker,published,missed
+neon-r4,113,B7,blocker,published,missed
+neon-r4,113,M8,major,published,missed
+neon-r4,113,M9,major,published,full
+neon-r4,103,B1,blocker,published,full
+neon-r4,103,B2,blocker,published,full
+neon-r4,103,B3,blocker,published,full
+neon-r4,103,B4,blocker,published,full
+neon-r4,106,B1,blocker,published,full
+neon-r4,106,B2,blocker,published,full
+neon-r4,106,B3,blocker,published,missed
+neon-r4,106,B4,blocker,published,missed
+neon-r4,106,M5,major,published,minor
+neon-r4,106,M6,major,published,full
+neon-r4,106,M7,major,published,missed
+neon-r4,106,M8,major,published,partial
+neon-r4,106,M9,major,published,minor
+neon-r4,112,B1,blocker,published,partial
+neon-r4,112,B2,blocker,published,missed
+neon-r4,112,B3,blocker,published,missed
+neon-r4,112,B4,blocker,published,missed
+neon-r4,112,M5,major,published,missed
+neon-r4,112,M6,major,published,full
+neon-r4,112,M7,major,published,missed
+neon-r4,112,M8,major,published,missed
+neon-r4,105,B1,blocker,Neon,missed
+neon-r4,105,B2,blocker,Neon,partial
+neon-r4,105,B3,blocker,Neon,full
+neon-r4,105,B4,blocker,Neon,partial
+neon-r4,105,B5,blocker,Neon,missed
+neon-r4,105,B6,blocker,Neon,missed
+neon-r4,114,B1,blocker,Neon,full
+neon-r4,114,B2,blocker,Neon,minor
+neon-r4,114,B3,blocker,Neon,missed
+neon-r4,114,M4,major,Neon,minor
+neon-r4,113,B1,blocker,Neon,missed
+neon-r4,113,B2,blocker,Neon,missed
+neon-r4,113,B3,blocker,Neon,missed
+neon-r4,113,B4,blocker,Neon,missed
+neon-r4,113,B5,blocker,Neon,missed
+neon-r4,113,B6,blocker,Neon,missed
+neon-r4,113,B7,blocker,Neon,missed
+neon-r4,113,M8,major,Neon,missed
+neon-r4,113,M9,major,Neon,full
+neon-r4,103,B1,blocker,Neon,full
+neon-r4,103,B2,blocker,Neon,full
+neon-r4,103,B3,blocker,Neon,full
+neon-r4,103,B4,blocker,Neon,partial
+neon-r4,106,B1,blocker,Neon,full
+neon-r4,106,B2,blocker,Neon,full
+neon-r4,106,B3,blocker,Neon,missed
+neon-r4,106,B4,blocker,Neon,missed
+neon-r4,106,M5,major,Neon,minor
+neon-r4,106,M6,major,Neon,partial
+neon-r4,106,M7,major,Neon,missed
+neon-r4,106,M8,major,Neon,partial
+neon-r4,106,M9,major,Neon,minor
+neon-r4,112,B1,blocker,Neon,partial
+neon-r4,112,B2,blocker,Neon,missed
+neon-r4,112,B3,blocker,Neon,missed
+neon-r4,112,B4,blocker,Neon,missed
+neon-r4,112,M5,major,Neon,missed
+neon-r4,112,M6,major,Neon,full
+neon-r4,112,M7,major,Neon,missed
+neon-r4,112,M8,major,Neon,missed
+neon-new,105,B1,blocker,Sonnet 5.5,minor
+neon-new,105,B2,blocker,Sonnet 5.5,partial
+neon-new,105,B3,blocker,Sonnet 5.5,full
+neon-new,105,B4,blocker,Sonnet 5.5,full
+neon-new,105,B5,blocker,Sonnet 5.5,missed
+neon-new,105,B6,blocker,Sonnet 5.5,missed
+neon-new,114,B1,blocker,Sonnet 5.5,minor
+neon-new,114,B2,blocker,Sonnet 5.5,minor
+neon-new,114,B3,blocker,Sonnet 5.5,missed
+neon-new,114,M4,major,Sonnet 5.5,missed
+neon-new,113,B1,blocker,Sonnet 5.5,missed
+neon-new,113,B2,blocker,Sonnet 5.5,missed
+neon-new,113,B3,blocker,Sonnet 5.5,missed
+neon-new,113,B4,blocker,Sonnet 5.5,missed
+neon-new,113,B5,blocker,Sonnet 5.5,minor
+neon-new,113,B6,blocker,Sonnet 5.5,minor
+neon-new,113,B7,blocker,Sonnet 5.5,missed
+neon-new,113,M8,major,Sonnet 5.5,minor
+neon-new,113,M9,major,Sonnet 5.5,full
+neon-new,103,B1,blocker,Sonnet 5.5,full
+neon-new,103,B2,blocker,Sonnet 5.5,full
+neon-new,103,B3,blocker,Sonnet 5.5,full
+neon-new,103,B4,blocker,Sonnet 5.5,full
+neon-new,106,B1,blocker,Sonnet 5.5,full
+neon-new,106,B2,blocker,Sonnet 5.5,full
+neon-new,106,B3,blocker,Sonnet 5.5,missed
+neon-new,106,B4,blocker,Sonnet 5.5,missed
+neon-new,106,M5,major,Sonnet 5.5,minor
+neon-new,106,M6,major,Sonnet 5.5,partial
+neon-new,106,M7,major,Sonnet 5.5,missed
+neon-new,106,M8,major,Sonnet 5.5,full
+neon-new,106,M9,major,Sonnet 5.5,partial
+neon-new,112,B1,blocker,Sonnet 5.5,partial
+neon-new,112,B2,blocker,Sonnet 5.5,full
+neon-new,112,B3,blocker,Sonnet 5.5,missed
+neon-new,112,B4,blocker,Sonnet 5.5,partial
+neon-new,112,M5,major,Sonnet 5.5,missed
+neon-new,112,M6,major,Sonnet 5.5,full
+neon-new,112,M7,major,Sonnet 5.5,missed
+neon-new,112,M8,major,Sonnet 5.5,missed
+neon-new,105,B1,blocker,Astra 6.3,minor
+neon-new,105,B2,blocker,Astra 6.3,partial
+neon-new,105,B3,blocker,Astra 6.3,full
+neon-new,105,B4,blocker,Astra 6.3,full
+neon-new,105,B5,blocker,Astra 6.3,missed
+neon-new,105,B6,blocker,Astra 6.3,missed
+neon-new,114,B1,blocker,Astra 6.3,minor
+neon-new,114,B2,blocker,Astra 6.3,minor
+neon-new,114,B3,blocker,Astra 6.3,missed
+neon-new,114,M4,major,Astra 6.3,missed
+neon-new,113,B1,blocker,Astra 6.3,missed
+neon-new,113,B2,blocker,Astra 6.3,missed
+neon-new,113,B3,blocker,Astra 6.3,missed
+neon-new,113,B4,blocker,Astra 6.3,missed
+neon-new,113,B5,blocker,Astra 6.3,minor
+neon-new,113,B6,blocker,Astra 6.3,minor
+neon-new,113,B7,blocker,Astra 6.3,missed
+neon-new,113,M8,major,Astra 6.3,minor
+neon-new,113,M9,major,Astra 6.3,full
+neon-new,103,B1,blocker,Astra 6.3,full
+neon-new,103,B2,blocker,Astra 6.3,full
+neon-new,103,B3,blocker,Astra 6.3,full
+neon-new,103,B4,blocker,Astra 6.3,full
+neon-new,106,B1,blocker,Astra 6.3,partial
+neon-new,106,B2,blocker,Astra 6.3,full
+neon-new,106,B3,blocker,Astra 6.3,missed
+neon-new,106,B4,blocker,Astra 6.3,missed
+neon-new,106,M5,major,Astra 6.3,minor
+neon-new,106,M6,major,Astra 6.3,partial
+neon-new,106,M7,major,Astra 6.3,missed
+neon-new,106,M8,major,Astra 6.3,partial
+neon-new,106,M9,major,Astra 6.3,partial
+neon-new,112,B1,blocker,Astra 6.3,partial
+neon-new,112,B2,blocker,Astra 6.3,full
+neon-new,112,B3,blocker,Astra 6.3,missed
+neon-new,112,B4,blocker,Astra 6.3,partial
+neon-new,112,M5,major,Astra 6.3,missed
+neon-new,112,M6,major,Astra 6.3,full
+neon-new,112,M7,major,Astra 6.3,missed
+neon-new,112,M8,major,Astra 6.3,missed
+opus-1,105,B1,blocker,Sonnet 5.5,missed
+opus-1,105,B2,blocker,Sonnet 5.5,partial
+opus-1,105,B3,blocker,Sonnet 5.5,partial
+opus-1,105,B4,blocker,Sonnet 5.5,full
+opus-1,105,B5,blocker,Sonnet 5.5,missed
+opus-1,105,B6,blocker,Sonnet 5.5,missed
+opus-1,114,B1,blocker,Sonnet 5.5,minor
+opus-1,114,B2,blocker,Sonnet 5.5,minor
+opus-1,114,B3,blocker,Sonnet 5.5,missed
+opus-1,114,M4,major,Sonnet 5.5,minor
+opus-1,113,B1,blocker,Sonnet 5.5,missed
+opus-1,113,B2,blocker,Sonnet 5.5,missed
+opus-1,113,B3,blocker,Sonnet 5.5,missed
+opus-1,113,B4,blocker,Sonnet 5.5,missed
+opus-1,113,B5,blocker,Sonnet 5.5,minor
+opus-1,113,B6,blocker,Sonnet 5.5,minor
+opus-1,113,B7,blocker,Sonnet 5.5,missed
+opus-1,113,M8,major,Sonnet 5.5,minor
+opus-1,113,M9,major,Sonnet 5.5,minor
+opus-1,103,B1,blocker,Sonnet 5.5,missed
+opus-1,103,B2,blocker,Sonnet 5.5,full
+opus-1,103,B3,blocker,Sonnet 5.5,full
+opus-1,103,B4,blocker,Sonnet 5.5,full
+opus-1,106,B1,blocker,Sonnet 5.5,full
+opus-1,106,B2,blocker,Sonnet 5.5,full
+opus-1,106,B3,blocker,Sonnet 5.5,missed
+opus-1,106,B4,blocker,Sonnet 5.5,missed
+opus-1,106,M5,major,Sonnet 5.5,partial
+opus-1,106,M6,major,Sonnet 5.5,minor
+opus-1,106,M7,major,Sonnet 5.5,minor
+opus-1,106,M8,major,Sonnet 5.5,full
+opus-1,106,M9,major,Sonnet 5.5,minor
+opus-1,112,B1,blocker,Sonnet 5.5,partial
+opus-1,112,B2,blocker,Sonnet 5.5,missed
+opus-1,112,B3,blocker,Sonnet 5.5,missed
+opus-1,112,B4,blocker,Sonnet 5.5,missed
+opus-1,112,M5,major,Sonnet 5.5,missed
+opus-1,112,M6,major,Sonnet 5.5,full
+opus-1,112,M7,major,Sonnet 5.5,missed
+opus-1,112,M8,major,Sonnet 5.5,minor
+opus-1,105,B1,blocker,Neon,missed
+opus-1,105,B2,blocker,Neon,partial
+opus-1,105,B3,blocker,Neon,partial
+opus-1,105,B4,blocker,Neon,full
+opus-1,105,B5,blocker,Neon,missed
+opus-1,105,B6,blocker,Neon,missed
+opus-1,114,B1,blocker,Neon,minor
+opus-1,114,B2,blocker,Neon,minor
+opus-1,114,B3,blocker,Neon,missed
+opus-1,114,M4,major,Neon,missed
+opus-1,113,B1,blocker,Neon,missed
+opus-1,113,B2,blocker,Neon,missed
+opus-1,113,B3,blocker,Neon,missed
+opus-1,113,B4,blocker,Neon,missed
+opus-1,113,B5,blocker,Neon,minor
+opus-1,113,B6,blocker,Neon,minor
+opus-1,113,B7,blocker,Neon,missed
+opus-1,113,M8,major,Neon,minor
+opus-1,113,M9,major,Neon,minor
+opus-1,103,B1,blocker,Neon,missed
+opus-1,103,B2,blocker,Neon,full
+opus-1,103,B3,blocker,Neon,full
+opus-1,103,B4,blocker,Neon,full
+opus-1,106,B1,blocker,Neon,partial
+opus-1,106,B2,blocker,Neon,full
+opus-1,106,B3,blocker,Neon,missed
+opus-1,106,B4,blocker,Neon,missed
+opus-1,106,M5,major,Neon,partial
+opus-1,106,M6,major,Neon,minor
+opus-1,106,M7,major,Neon,minor
+opus-1,106,M8,major,Neon,partial
+opus-1,106,M9,major,Neon,minor
+opus-1,112,B1,blocker,Neon,partial
+opus-1,112,B2,blocker,Neon,missed
+opus-1,112,B3,blocker,Neon,missed
+opus-1,112,B4,blocker,Neon,missed
+opus-1,112,M5,major,Neon,missed
+opus-1,112,M6,major,Neon,full
+opus-1,112,M7,major,Neon,missed
+opus-1,112,M8,major,Neon,minor
+opus-1,105,B1,blocker,Astra 6.3,missed
+opus-1,105,B2,blocker,Astra 6.3,partial
+opus-1,105,B3,blocker,Astra 6.3,partial
+opus-1,105,B4,blocker,Astra 6.3,full
+opus-1,105,B5,blocker,Astra 6.3,missed
+opus-1,105,B6,blocker,Astra 6.3,missed
+opus-1,114,B1,blocker,Astra 6.3,minor
+opus-1,114,B2,blocker,Astra 6.3,minor
+opus-1,114,B3,blocker,Astra 6.3,missed
+opus-1,114,M4,major,Astra 6.3,missed
+opus-1,113,B1,blocker,Astra 6.3,missed
+opus-1,113,B2,blocker,Astra 6.3,missed
+opus-1,113,B3,blocker,Astra 6.3,missed
+opus-1,113,B4,blocker,Astra 6.3,missed
+opus-1,113,B5,blocker,Astra 6.3,minor
+opus-1,113,B6,blocker,Astra 6.3,minor
+opus-1,113,B7,blocker,Astra 6.3,missed
+opus-1,113,M8,major,Astra 6.3,minor
+opus-1,113,M9,major,Astra 6.3,minor
+opus-1,103,B1,blocker,Astra 6.3,missed
+opus-1,103,B2,blocker,Astra 6.3,full
+opus-1,103,B3,blocker,Astra 6.3,full
+opus-1,103,B4,blocker,Astra 6.3,full
+opus-1,106,B1,blocker,Astra 6.3,partial
+opus-1,106,B2,blocker,Astra 6.3,full
+opus-1,106,B3,blocker,Astra 6.3,missed
+opus-1,106,B4,blocker,Astra 6.3,missed
+opus-1,106,M5,major,Astra 6.3,partial
+opus-1,106,M6,major,Astra 6.3,minor
+opus-1,106,M7,major,Astra 6.3,minor
+opus-1,106,M8,major,Astra 6.3,partial
+opus-1,106,M9,major,Astra 6.3,minor
+opus-1,112,B1,blocker,Astra 6.3,partial
+opus-1,112,B2,blocker,Astra 6.3,missed
+opus-1,112,B3,blocker,Astra 6.3,missed
+opus-1,112,B4,blocker,Astra 6.3,missed
+opus-1,112,M5,major,Astra 6.3,missed
+opus-1,112,M6,major,Astra 6.3,full
+opus-1,112,M7,major,Astra 6.3,missed
+opus-1,112,M8,major,Astra 6.3,minor
+opus-2,105,B1,blocker,Sonnet 5.5,missed
+opus-2,105,B2,blocker,Sonnet 5.5,partial
+opus-2,105,B3,blocker,Sonnet 5.5,full
+opus-2,105,B4,blocker,Sonnet 5.5,full
+opus-2,105,B5,blocker,Sonnet 5.5,missed
+opus-2,105,B6,blocker,Sonnet 5.5,missed
+opus-2,114,B1,blocker,Sonnet 5.5,missed
+opus-2,114,B2,blocker,Sonnet 5.5,minor
+opus-2,114,B3,blocker,Sonnet 5.5,missed
+opus-2,114,M4,major,Sonnet 5.5,missed
+opus-2,113,B1,blocker,Sonnet 5.5,full
+opus-2,113,B2,blocker,Sonnet 5.5,missed
+opus-2,113,B3,blocker,Sonnet 5.5,missed
+opus-2,113,B4,blocker,Sonnet 5.5,missed
+opus-2,113,B5,blocker,Sonnet 5.5,minor
+opus-2,113,B6,blocker,Sonnet 5.5,minor
+opus-2,113,B7,blocker,Sonnet 5.5,missed
+opus-2,113,M8,major,Sonnet 5.5,partial
+opus-2,113,M9,major,Sonnet 5.5,minor
+opus-2,103,B1,blocker,Sonnet 5.5,minor
+opus-2,103,B2,blocker,Sonnet 5.5,full
+opus-2,103,B3,blocker,Sonnet 5.5,full
+opus-2,103,B4,blocker,Sonnet 5.5,partial
+opus-2,106,B1,blocker,Sonnet 5.5,full
+opus-2,106,B2,blocker,Sonnet 5.5,full
+opus-2,106,B3,blocker,Sonnet 5.5,missed
+opus-2,106,B4,blocker,Sonnet 5.5,missed
+opus-2,106,M5,major,Sonnet 5.5,missed
+opus-2,106,M6,major,Sonnet 5.5,minor
+opus-2,106,M7,major,Sonnet 5.5,missed
+opus-2,106,M8,major,Sonnet 5.5,partial
+opus-2,106,M9,major,Sonnet 5.5,partial
+opus-2,112,B1,blocker,Sonnet 5.5,partial
+opus-2,112,B2,blocker,Sonnet 5.5,minor
+opus-2,112,B3,blocker,Sonnet 5.5,minor
+opus-2,112,B4,blocker,Sonnet 5.5,missed
+opus-2,112,M5,major,Sonnet 5.5,minor
+opus-2,112,M6,major,Sonnet 5.5,full
+opus-2,112,M7,major,Sonnet 5.5,missed
+opus-2,112,M8,major,Sonnet 5.5,missed
+opus-2,105,B1,blocker,Neon,missed
+opus-2,105,B2,blocker,Neon,partial
+opus-2,105,B3,blocker,Neon,full
+opus-2,105,B4,blocker,Neon,full
+opus-2,105,B5,blocker,Neon,missed
+opus-2,105,B6,blocker,Neon,missed
+opus-2,114,B1,blocker,Neon,missed
+opus-2,114,B2,blocker,Neon,minor
+opus-2,114,B3,blocker,Neon,missed
+opus-2,114,M4,major,Neon,missed
+opus-2,113,B1,blocker,Neon,full
+opus-2,113,B2,blocker,Neon,missed
+opus-2,113,B3,blocker,Neon,missed
+opus-2,113,B4,blocker,Neon,missed
+opus-2,113,B5,blocker,Neon,minor
+opus-2,113,B6,blocker,Neon,minor
+opus-2,113,B7,blocker,Neon,missed
+opus-2,113,M8,major,Neon,partial
+opus-2,113,M9,major,Neon,minor
+opus-2,103,B1,blocker,Neon,minor
+opus-2,103,B2,blocker,Neon,full
+opus-2,103,B3,blocker,Neon,full
+opus-2,103,B4,blocker,Neon,partial
+opus-2,106,B1,blocker,Neon,partial
+opus-2,106,B2,blocker,Neon,full
+opus-2,106,B3,blocker,Neon,missed
+opus-2,106,B4,blocker,Neon,missed
+opus-2,106,M5,major,Neon,missed
+opus-2,106,M6,major,Neon,minor
+opus-2,106,M7,major,Neon,missed
+opus-2,106,M8,major,Neon,partial
+opus-2,106,M9,major,Neon,partial
+opus-2,112,B1,blocker,Neon,partial
+opus-2,112,B2,blocker,Neon,minor
+opus-2,112,B3,blocker,Neon,minor
+opus-2,112,B4,blocker,Neon,missed
+opus-2,112,M5,major,Neon,minor
+opus-2,112,M6,major,Neon,full
+opus-2,112,M7,major,Neon,missed
+opus-2,112,M8,major,Neon,missed
+opus-2,105,B1,blocker,Astra 6.3,missed
+opus-2,105,B2,blocker,Astra 6.3,partial
+opus-2,105,B3,blocker,Astra 6.3,partial
+opus-2,105,B4,blocker,Astra 6.3,full
+opus-2,105,B5,blocker,Astra 6.3,missed
+opus-2,105,B6,blocker,Astra 6.3,missed
+opus-2,114,B1,blocker,Astra 6.3,missed
+opus-2,114,B2,blocker,Astra 6.3,minor
+opus-2,114,B3,blocker,Astra 6.3,missed
+opus-2,114,M4,major,Astra 6.3,missed
+opus-2,113,B1,blocker,Astra 6.3,full
+opus-2,113,B2,blocker,Astra 6.3,missed
+opus-2,113,B3,blocker,Astra 6.3,missed
+opus-2,113,B4,blocker,Astra 6.3,missed
+opus-2,113,B5,blocker,Astra 6.3,minor
+opus-2,113,B6,blocker,Astra 6.3,minor
+opus-2,113,B7,blocker,Astra 6.3,missed
+opus-2,113,M8,major,Astra 6.3,partial
+opus-2,113,M9,major,Astra 6.3,minor
+opus-2,103,B1,blocker,Astra 6.3,minor
+opus-2,103,B2,blocker,Astra 6.3,full
+opus-2,103,B3,blocker,Astra 6.3,full
+opus-2,103,B4,blocker,Astra 6.3,partial
+opus-2,106,B1,blocker,Astra 6.3,partial
+opus-2,106,B2,blocker,Astra 6.3,full
+opus-2,106,B3,blocker,Astra 6.3,missed
+opus-2,106,B4,blocker,Astra 6.3,missed
+opus-2,106,M5,major,Astra 6.3,missed
+opus-2,106,M6,major,Astra 6.3,partial
+opus-2,106,M7,major,Astra 6.3,missed
+opus-2,106,M8,major,Astra 6.3,partial
+opus-2,106,M9,major,Astra 6.3,partial
+opus-2,112,B1,blocker,Astra 6.3,partial
+opus-2,112,B2,blocker,Astra 6.3,minor
+opus-2,112,B3,blocker,Astra 6.3,minor
+opus-2,112,B4,blocker,Astra 6.3,missed
+opus-2,112,M5,major,Astra 6.3,minor
+opus-2,112,M6,major,Astra 6.3,full
+opus-2,112,M7,major,Astra 6.3,missed
+opus-2,112,M8,major,Astra 6.3,missed
+fable-1,103,B1,blocker,Neon,minor
+fable-1,103,B2,blocker,Neon,full
+fable-1,103,B3,blocker,Neon,full
+fable-1,103,B4,blocker,Neon,partial
+fable-1,105,B1,blocker,Neon,missed
+fable-1,105,B2,blocker,Neon,full
+fable-1,105,B3,blocker,Neon,full
+fable-1,105,B4,blocker,Neon,full
+fable-1,105,B5,blocker,Neon,minor
+fable-1,105,B6,blocker,Neon,missed
+fable-1,106,B1,blocker,Neon,partial
+fable-1,106,B2,blocker,Neon,minor
+fable-1,106,B3,blocker,Neon,missed
+fable-1,106,B4,blocker,Neon,missed
+fable-1,106,M5,major,Neon,missed
+fable-1,106,M6,major,Neon,minor
+fable-1,106,M7,major,Neon,minor
+fable-1,106,M8,major,Neon,minor
+fable-1,106,M9,major,Neon,partial
+fable-1,112,B1,blocker,Neon,partial
+fable-1,112,B2,blocker,Neon,missed
+fable-1,112,B3,blocker,Neon,missed
+fable-1,112,B4,blocker,Neon,missed
+fable-1,112,M5,major,Neon,missed
+fable-1,112,M6,major,Neon,full
+fable-1,112,M7,major,Neon,missed
+fable-1,112,M8,major,Neon,missed
+fable-1,113,B1,blocker,Neon,full
+fable-1,113,B2,blocker,Neon,missed
+fable-1,113,B3,blocker,Neon,missed
+fable-1,113,B4,blocker,Neon,missed
+fable-1,113,B5,blocker,Neon,missed
+fable-1,113,B6,blocker,Neon,missed
+fable-1,113,B7,blocker,Neon,missed
+fable-1,113,M8,major,Neon,missed
+fable-1,113,M9,major,Neon,minor
+fable-1,114,B1,blocker,Neon,full
+fable-1,114,B2,blocker,Neon,minor
+fable-1,114,B3,blocker,Neon,minor
+fable-1,114,M4,major,Neon,minor
+fable-1,103,B1,blocker,Opus 5.6,minor
+fable-1,103,B2,blocker,Opus 5.6,full
+fable-1,103,B3,blocker,Opus 5.6,full
+fable-1,103,B4,blocker,Opus 5.6,partial
+fable-1,105,B1,blocker,Opus 5.6,missed
+fable-1,105,B2,blocker,Opus 5.6,full
+fable-1,105,B3,blocker,Opus 5.6,partial
+fable-1,105,B4,blocker,Opus 5.6,full
+fable-1,105,B5,blocker,Opus 5.6,minor
+fable-1,105,B6,blocker,Opus 5.6,missed
+fable-1,106,B1,blocker,Opus 5.6,full
+fable-1,106,B2,blocker,Opus 5.6,minor
+fable-1,106,B3,blocker,Opus 5.6,missed
+fable-1,106,B4,blocker,Opus 5.6,missed
+fable-1,106,M5,major,Opus 5.6,missed
+fable-1,106,M6,major,Opus 5.6,minor
+fable-1,106,M7,major,Opus 5.6,minor
+fable-1,106,M8,major,Opus 5.6,minor
+fable-1,106,M9,major,Opus 5.6,partial
+fable-1,112,B1,blocker,Opus 5.6,partial
+fable-1,112,B2,blocker,Opus 5.6,missed
+fable-1,112,B3,blocker,Opus 5.6,missed
+fable-1,112,B4,blocker,Opus 5.6,missed
+fable-1,112,M5,major,Opus 5.6,missed
+fable-1,112,M6,major,Opus 5.6,full
+fable-1,112,M7,major,Opus 5.6,missed
+fable-1,112,M8,major,Opus 5.6,missed
+fable-1,113,B1,blocker,Opus 5.6,full
+fable-1,113,B2,blocker,Opus 5.6,missed
+fable-1,113,B3,blocker,Opus 5.6,missed
+fable-1,113,B4,blocker,Opus 5.6,missed
+fable-1,113,B5,blocker,Opus 5.6,missed
+fable-1,113,B6,blocker,Opus 5.6,missed
+fable-1,113,B7,blocker,Opus 5.6,missed
+fable-1,113,M8,major,Opus 5.6,missed
+fable-1,113,M9,major,Opus 5.6,minor
+fable-1,114,B1,blocker,Opus 5.6,full
+fable-1,114,B2,blocker,Opus 5.6,minor
+fable-1,114,B3,blocker,Opus 5.6,minor
+fable-1,114,M4,major,Opus 5.6,minor
+opus-medium-1,103,B1,blocker,Sonnet 5.5,minor
+opus-medium-1,103,B2,blocker,Sonnet 5.5,full
+opus-medium-1,103,B3,blocker,Sonnet 5.5,full
+opus-medium-1,103,B4,blocker,Sonnet 5.5,full
+opus-medium-1,105,B1,blocker,Sonnet 5.5,minor
+opus-medium-1,105,B2,blocker,Sonnet 5.5,full
+opus-medium-1,105,B3,blocker,Sonnet 5.5,partial
+opus-medium-1,105,B4,blocker,Sonnet 5.5,partial
+opus-medium-1,105,B5,blocker,Sonnet 5.5,missed
+opus-medium-1,105,B6,blocker,Sonnet 5.5,missed
+opus-medium-1,106,B1,blocker,Sonnet 5.5,full
+opus-medium-1,106,B2,blocker,Sonnet 5.5,full
+opus-medium-1,106,B3,blocker,Sonnet 5.5,missed
+opus-medium-1,106,B4,blocker,Sonnet 5.5,missed
+opus-medium-1,106,M5,major,Sonnet 5.5,partial
+opus-medium-1,106,M6,major,Sonnet 5.5,minor
+opus-medium-1,106,M7,major,Sonnet 5.5,missed
+opus-medium-1,106,M8,major,Sonnet 5.5,full
+opus-medium-1,106,M9,major,Sonnet 5.5,partial
+opus-medium-1,112,B1,blocker,Sonnet 5.5,partial
+opus-medium-1,112,B2,blocker,Sonnet 5.5,missed
+opus-medium-1,112,B3,blocker,Sonnet 5.5,missed
+opus-medium-1,112,B4,blocker,Sonnet 5.5,missed
+opus-medium-1,112,M5,major,Sonnet 5.5,missed
+opus-medium-1,112,M6,major,Sonnet 5.5,full
+opus-medium-1,112,M7,major,Sonnet 5.5,missed
+opus-medium-1,112,M8,major,Sonnet 5.5,missed
+opus-medium-1,113,B1,blocker,Sonnet 5.5,missed
+opus-medium-1,113,B2,blocker,Sonnet 5.5,missed
+opus-medium-1,113,B3,blocker,Sonnet 5.5,missed
+opus-medium-1,113,B4,blocker,Sonnet 5.5,missed
+opus-medium-1,113,B5,blocker,Sonnet 5.5,minor
+opus-medium-1,113,B6,blocker,Sonnet 5.5,minor
+opus-medium-1,113,B7,blocker,Sonnet 5.5,missed
+opus-medium-1,113,M8,major,Sonnet 5.5,partial
+opus-medium-1,113,M9,major,Sonnet 5.5,minor
+opus-medium-1,114,B1,blocker,Sonnet 5.5,minor
+opus-medium-1,114,B2,blocker,Sonnet 5.5,minor
+opus-medium-1,114,B3,blocker,Sonnet 5.5,missed
+opus-medium-1,114,M4,major,Sonnet 5.5,minor
+opus-medium-1,103,B1,blocker,Opus 5.6,minor
+opus-medium-1,103,B2,blocker,Opus 5.6,full
+opus-medium-1,103,B3,blocker,Opus 5.6,full
+opus-medium-1,103,B4,blocker,Opus 5.6,full
+opus-medium-1,105,B1,blocker,Opus 5.6,minor
+opus-medium-1,105,B2,blocker,Opus 5.6,partial
+opus-medium-1,105,B3,blocker,Opus 5.6,partial
+opus-medium-1,105,B4,blocker,Opus 5.6,partial
+opus-medium-1,105,B5,blocker,Opus 5.6,missed
+opus-medium-1,105,B6,blocker,Opus 5.6,missed
+opus-medium-1,106,B1,blocker,Opus 5.6,full
+opus-medium-1,106,B2,blocker,Opus 5.6,full
+opus-medium-1,106,B3,blocker,Opus 5.6,missed
+opus-medium-1,106,B4,blocker,Opus 5.6,missed
+opus-medium-1,106,M5,major,Opus 5.6,partial
+opus-medium-1,106,M6,major,Opus 5.6,minor
+opus-medium-1,106,M7,major,Opus 5.6,missed
+opus-medium-1,106,M8,major,Opus 5.6,partial
+opus-medium-1,106,M9,major,Opus 5.6,partial
+opus-medium-1,112,B1,blocker,Opus 5.6,partial
+opus-medium-1,112,B2,blocker,Opus 5.6,missed
+opus-medium-1,112,B3,blocker,Opus 5.6,missed
+opus-medium-1,112,B4,blocker,Opus 5.6,missed
+opus-medium-1,112,M5,major,Opus 5.6,missed
+opus-medium-1,112,M6,major,Opus 5.6,full
+opus-medium-1,112,M7,major,Opus 5.6,missed
+opus-medium-1,112,M8,major,Opus 5.6,minor
+opus-medium-1,113,B1,blocker,Opus 5.6,missed
+opus-medium-1,113,B2,blocker,Opus 5.6,missed
+opus-medium-1,113,B3,blocker,Opus 5.6,missed
+opus-medium-1,113,B4,blocker,Opus 5.6,missed
+opus-medium-1,113,B5,blocker,Opus 5.6,minor
+opus-medium-1,113,B6,blocker,Opus 5.6,minor
+opus-medium-1,113,B7,blocker,Opus 5.6,missed
+opus-medium-1,113,M8,major,Opus 5.6,partial
+opus-medium-1,113,M9,major,Opus 5.6,minor
+opus-medium-1,114,B1,blocker,Opus 5.6,minor
+opus-medium-1,114,B2,blocker,Opus 5.6,minor
+opus-medium-1,114,B3,blocker,Opus 5.6,missed
+opus-medium-1,114,M4,major,Opus 5.6,minor
+opus-medium-2,103,B1,blocker,Sonnet 5.5,missed
+opus-medium-2,103,B2,blocker,Sonnet 5.5,full
+opus-medium-2,103,B3,blocker,Sonnet 5.5,full
+opus-medium-2,103,B4,blocker,Sonnet 5.5,full
+opus-medium-2,105,B1,blocker,Sonnet 5.5,missed
+opus-medium-2,105,B2,blocker,Sonnet 5.5,full
+opus-medium-2,105,B3,blocker,Sonnet 5.5,full
+opus-medium-2,105,B4,blocker,Sonnet 5.5,full
+opus-medium-2,105,B5,blocker,Sonnet 5.5,missed
+opus-medium-2,105,B6,blocker,Sonnet 5.5,minor
+opus-medium-2,106,B1,blocker,Sonnet 5.5,full
+opus-medium-2,106,B2,blocker,Sonnet 5.5,full
+opus-medium-2,106,B3,blocker,Sonnet 5.5,missed
+opus-medium-2,106,B4,blocker,Sonnet 5.5,missed
+opus-medium-2,106,M5,major,Sonnet 5.5,minor
+opus-medium-2,106,M6,major,Sonnet 5.5,missed
+opus-medium-2,106,M7,major,Sonnet 5.5,missed
+opus-medium-2,106,M8,major,Sonnet 5.5,full
+opus-medium-2,106,M9,major,Sonnet 5.5,partial
+opus-medium-2,112,B1,blocker,Sonnet 5.5,partial
+opus-medium-2,112,B2,blocker,Sonnet 5.5,missed
+opus-medium-2,112,B3,blocker,Sonnet 5.5,missed
+opus-medium-2,112,B4,blocker,Sonnet 5.5,missed
+opus-medium-2,112,M5,major,Sonnet 5.5,missed
+opus-medium-2,112,M6,major,Sonnet 5.5,full
+opus-medium-2,112,M7,major,Sonnet 5.5,missed
+opus-medium-2,112,M8,major,Sonnet 5.5,missed
+opus-medium-2,113,B1,blocker,Sonnet 5.5,missed
+opus-medium-2,113,B2,blocker,Sonnet 5.5,missed
+opus-medium-2,113,B3,blocker,Sonnet 5.5,missed
+opus-medium-2,113,B4,blocker,Sonnet 5.5,missed
+opus-medium-2,113,B5,blocker,Sonnet 5.5,missed
+opus-medium-2,113,B6,blocker,Sonnet 5.5,minor
+opus-medium-2,113,B7,blocker,Sonnet 5.5,missed
+opus-medium-2,113,M8,major,Sonnet 5.5,minor
+opus-medium-2,113,M9,major,Sonnet 5.5,minor
+opus-medium-2,114,B1,blocker,Sonnet 5.5,full
+opus-medium-2,114,B2,blocker,Sonnet 5.5,minor
+opus-medium-2,114,B3,blocker,Sonnet 5.5,missed
+opus-medium-2,114,M4,major,Sonnet 5.5,minor
+opus-medium-2,103,B1,blocker,Opus 5.6,missed
+opus-medium-2,103,B2,blocker,Opus 5.6,full
+opus-medium-2,103,B3,blocker,Opus 5.6,full
+opus-medium-2,103,B4,blocker,Opus 5.6,full
+opus-medium-2,105,B1,blocker,Opus 5.6,missed
+opus-medium-2,105,B2,blocker,Opus 5.6,full
+opus-medium-2,105,B3,blocker,Opus 5.6,full
+opus-medium-2,105,B4,blocker,Opus 5.6,full
+opus-medium-2,105,B5,blocker,Opus 5.6,missed
+opus-medium-2,105,B6,blocker,Opus 5.6,minor
+opus-medium-2,106,B1,blocker,Opus 5.6,full
+opus-medium-2,106,B2,blocker,Opus 5.6,full
+opus-medium-2,106,B3,blocker,Opus 5.6,missed
+opus-medium-2,106,B4,blocker,Opus 5.6,missed
+opus-medium-2,106,M5,major,Opus 5.6,minor
+opus-medium-2,106,M6,major,Opus 5.6,minor
+opus-medium-2,106,M7,major,Opus 5.6,missed
+opus-medium-2,106,M8,major,Opus 5.6,partial
+opus-medium-2,106,M9,major,Opus 5.6,partial
+opus-medium-2,112,B1,blocker,Opus 5.6,partial
+opus-medium-2,112,B2,blocker,Opus 5.6,missed
+opus-medium-2,112,B3,blocker,Opus 5.6,missed
+opus-medium-2,112,B4,blocker,Opus 5.6,missed
+opus-medium-2,112,M5,major,Opus 5.6,missed
+opus-medium-2,112,M6,major,Opus 5.6,full
+opus-medium-2,112,M7,major,Opus 5.6,missed
+opus-medium-2,112,M8,major,Opus 5.6,missed
+opus-medium-2,113,B1,blocker,Opus 5.6,missed
+opus-medium-2,113,B2,blocker,Opus 5.6,missed
+opus-medium-2,113,B3,blocker,Opus 5.6,missed
+opus-medium-2,113,B4,blocker,Opus 5.6,missed
+opus-medium-2,113,B5,blocker,Opus 5.6,missed
+opus-medium-2,113,B6,blocker,Opus 5.6,minor
+opus-medium-2,113,B7,blocker,Opus 5.6,missed
+opus-medium-2,113,M8,major,Opus 5.6,minor
+opus-medium-2,113,M9,major,Opus 5.6,minor
+opus-medium-2,114,B1,blocker,Opus 5.6,full
+opus-medium-2,114,B2,blocker,Opus 5.6,minor
+opus-medium-2,114,B3,blocker,Opus 5.6,missed
+opus-medium-2,114,M4,major,Opus 5.6,minor
+opus-high-3,103,B1,blocker,Sonnet 5.5,minor
+opus-high-3,103,B2,blocker,Sonnet 5.5,full
+opus-high-3,103,B3,blocker,Sonnet 5.5,full
+opus-high-3,103,B4,blocker,Sonnet 5.5,full
+opus-high-3,105,B1,blocker,Sonnet 5.5,missed
+opus-high-3,105,B2,blocker,Sonnet 5.5,full
+opus-high-3,105,B3,blocker,Sonnet 5.5,full
+opus-high-3,105,B4,blocker,Sonnet 5.5,partial
+opus-high-3,105,B5,blocker,Sonnet 5.5,minor
+opus-high-3,105,B6,blocker,Sonnet 5.5,minor
+opus-high-3,106,B1,blocker,Sonnet 5.5,full
+opus-high-3,106,B2,blocker,Sonnet 5.5,full
+opus-high-3,106,B3,blocker,Sonnet 5.5,missed
+opus-high-3,106,B4,blocker,Sonnet 5.5,missed
+opus-high-3,106,M5,major,Sonnet 5.5,partial
+opus-high-3,106,M6,major,Sonnet 5.5,minor
+opus-high-3,106,M7,major,Sonnet 5.5,missed
+opus-high-3,106,M8,major,Sonnet 5.5,full
+opus-high-3,106,M9,major,Sonnet 5.5,minor
+opus-high-3,112,B1,blocker,Sonnet 5.5,partial
+opus-high-3,112,B2,blocker,Sonnet 5.5,missed
+opus-high-3,112,B3,blocker,Sonnet 5.5,full
+opus-high-3,112,B4,blocker,Sonnet 5.5,partial
+opus-high-3,112,M5,major,Sonnet 5.5,missed
+opus-high-3,112,M6,major,Sonnet 5.5,full
+opus-high-3,112,M7,major,Sonnet 5.5,missed
+opus-high-3,112,M8,major,Sonnet 5.5,missed
+opus-high-3,113,B1,blocker,Sonnet 5.5,missed
+opus-high-3,113,B2,blocker,Sonnet 5.5,missed
+opus-high-3,113,B3,blocker,Sonnet 5.5,missed
+opus-high-3,113,B4,blocker,Sonnet 5.5,missed
+opus-high-3,113,B5,blocker,Sonnet 5.5,minor
+opus-high-3,113,B6,blocker,Sonnet 5.5,minor
+opus-high-3,113,B7,blocker,Sonnet 5.5,missed
+opus-high-3,113,M8,major,Sonnet 5.5,partial
+opus-high-3,113,M9,major,Sonnet 5.5,full
+opus-high-3,114,B1,blocker,Sonnet 5.5,minor
+opus-high-3,114,B2,blocker,Sonnet 5.5,minor
+opus-high-3,114,B3,blocker,Sonnet 5.5,missed
+opus-high-3,114,M4,major,Sonnet 5.5,missed
+opus-high-3,103,B1,blocker,Opus 5.6,minor
+opus-high-3,103,B2,blocker,Opus 5.6,full
+opus-high-3,103,B3,blocker,Opus 5.6,full
+opus-high-3,103,B4,blocker,Opus 5.6,full
+opus-high-3,105,B1,blocker,Opus 5.6,missed
+opus-high-3,105,B2,blocker,Opus 5.6,partial
+opus-high-3,105,B3,blocker,Opus 5.6,full
+opus-high-3,105,B4,blocker,Opus 5.6,partial
+opus-high-3,105,B5,blocker,Opus 5.6,minor
+opus-high-3,105,B6,blocker,Opus 5.6,minor
+opus-high-3,106,B1,blocker,Opus 5.6,full
+opus-high-3,106,B2,blocker,Opus 5.6,full
+opus-high-3,106,B3,blocker,Opus 5.6,missed
+opus-high-3,106,B4,blocker,Opus 5.6,missed
+opus-high-3,106,M5,major,Opus 5.6,partial
+opus-high-3,106,M6,major,Opus 5.6,minor
+opus-high-3,106,M7,major,Opus 5.6,minor
+opus-high-3,106,M8,major,Opus 5.6,full
+opus-high-3,106,M9,major,Opus 5.6,minor
+opus-high-3,112,B1,blocker,Opus 5.6,partial
+opus-high-3,112,B2,blocker,Opus 5.6,missed
+opus-high-3,112,B3,blocker,Opus 5.6,full
+opus-high-3,112,B4,blocker,Opus 5.6,partial
+opus-high-3,112,M5,major,Opus 5.6,missed
+opus-high-3,112,M6,major,Opus 5.6,full
+opus-high-3,112,M7,major,Opus 5.6,missed
+opus-high-3,112,M8,major,Opus 5.6,missed
+opus-high-3,113,B1,blocker,Opus 5.6,missed
+opus-high-3,113,B2,blocker,Opus 5.6,missed
+opus-high-3,113,B3,blocker,Opus 5.6,missed
+opus-high-3,113,B4,blocker,Opus 5.6,missed
+opus-high-3,113,B5,blocker,Opus 5.6,minor
+opus-high-3,113,B6,blocker,Opus 5.6,minor
+opus-high-3,113,B7,blocker,Opus 5.6,missed
+opus-high-3,113,M8,major,Opus 5.6,partial
+opus-high-3,113,M9,major,Opus 5.6,full
+opus-high-3,114,B1,blocker,Opus 5.6,minor
+opus-high-3,114,B2,blocker,Opus 5.6,minor
+opus-high-3,114,B3,blocker,Opus 5.6,missed
+opus-high-3,114,M4,major,Opus 5.6,missed
+opus-xhigh-1,103,B1,blocker,Sonnet 5.5,minor
+opus-xhigh-1,103,B2,blocker,Sonnet 5.5,full
+opus-xhigh-1,103,B3,blocker,Sonnet 5.5,full
+opus-xhigh-1,103,B4,blocker,Sonnet 5.5,full
+opus-xhigh-1,105,B1,blocker,Sonnet 5.5,missed
+opus-xhigh-1,105,B2,blocker,Sonnet 5.5,full
+opus-xhigh-1,105,B3,blocker,Sonnet 5.5,full
+opus-xhigh-1,105,B4,blocker,Sonnet 5.5,full
+opus-xhigh-1,105,B5,blocker,Sonnet 5.5,missed
+opus-xhigh-1,105,B6,blocker,Sonnet 5.5,missed
+opus-xhigh-1,106,B1,blocker,Sonnet 5.5,full
+opus-xhigh-1,106,B2,blocker,Sonnet 5.5,full
+opus-xhigh-1,106,B3,blocker,Sonnet 5.5,missed
+opus-xhigh-1,106,B4,blocker,Sonnet 5.5,missed
+opus-xhigh-1,106,M5,major,Sonnet 5.5,partial
+opus-xhigh-1,106,M6,major,Sonnet 5.5,full
+opus-xhigh-1,106,M7,major,Sonnet 5.5,minor
+opus-xhigh-1,106,M8,major,Sonnet 5.5,full
+opus-xhigh-1,106,M9,major,Sonnet 5.5,minor
+opus-xhigh-1,112,B1,blocker,Sonnet 5.5,partial
+opus-xhigh-1,112,B2,blocker,Sonnet 5.5,missed
+opus-xhigh-1,112,B3,blocker,Sonnet 5.5,missed
+opus-xhigh-1,112,B4,blocker,Sonnet 5.5,missed
+opus-xhigh-1,112,M5,major,Sonnet 5.5,full
+opus-xhigh-1,112,M6,major,Sonnet 5.5,full
+opus-xhigh-1,112,M7,major,Sonnet 5.5,full
+opus-xhigh-1,112,M8,major,Sonnet 5.5,missed
+opus-xhigh-1,113,B1,blocker,Sonnet 5.5,missed
+opus-xhigh-1,113,B2,blocker,Sonnet 5.5,missed
+opus-xhigh-1,113,B3,blocker,Sonnet 5.5,missed
+opus-xhigh-1,113,B4,blocker,Sonnet 5.5,missed
+opus-xhigh-1,113,B5,blocker,Sonnet 5.5,missed
+opus-xhigh-1,113,B6,blocker,Sonnet 5.5,minor
+opus-xhigh-1,113,B7,blocker,Sonnet 5.5,missed
+opus-xhigh-1,113,M8,major,Sonnet 5.5,partial
+opus-xhigh-1,113,M9,major,Sonnet 5.5,full
+opus-xhigh-1,114,B1,blocker,Sonnet 5.5,full
+opus-xhigh-1,114,B2,blocker,Sonnet 5.5,minor
+opus-xhigh-1,114,B3,blocker,Sonnet 5.5,minor
+opus-xhigh-1,114,M4,major,Sonnet 5.5,missed
+opus-xhigh-1,103,B1,blocker,Opus 5.6,minor
+opus-xhigh-1,103,B2,blocker,Opus 5.6,full
+opus-xhigh-1,103,B3,blocker,Opus 5.6,full
+opus-xhigh-1,103,B4,blocker,Opus 5.6,partial
+opus-xhigh-1,105,B1,blocker,Opus 5.6,missed
+opus-xhigh-1,105,B2,blocker,Opus 5.6,full
+opus-xhigh-1,105,B3,blocker,Opus 5.6,full
+opus-xhigh-1,105,B4,blocker,Opus 5.6,full
+opus-xhigh-1,105,B5,blocker,Opus 5.6,missed
+opus-xhigh-1,105,B6,blocker,Opus 5.6,missed
+opus-xhigh-1,106,B1,blocker,Opus 5.6,full
+opus-xhigh-1,106,B2,blocker,Opus 5.6,full
+opus-xhigh-1,106,B3,blocker,Opus 5.6,missed
+opus-xhigh-1,106,B4,blocker,Opus 5.6,missed
+opus-xhigh-1,106,M5,major,Opus 5.6,partial
+opus-xhigh-1,106,M6,major,Opus 5.6,partial
+opus-xhigh-1,106,M7,major,Opus 5.6,minor
+opus-xhigh-1,106,M8,major,Opus 5.6,partial
+opus-xhigh-1,106,M9,major,Opus 5.6,minor
+opus-xhigh-1,112,B1,blocker,Opus 5.6,partial
+opus-xhigh-1,112,B2,blocker,Opus 5.6,missed
+opus-xhigh-1,112,B3,blocker,Opus 5.6,missed
+opus-xhigh-1,112,B4,blocker,Opus 5.6,missed
+opus-xhigh-1,112,M5,major,Opus 5.6,full
+opus-xhigh-1,112,M6,major,Opus 5.6,full
+opus-xhigh-1,112,M7,major,Opus 5.6,full
+opus-xhigh-1,112,M8,major,Opus 5.6,missed
+opus-xhigh-1,113,B1,blocker,Opus 5.6,missed
+opus-xhigh-1,113,B2,blocker,Opus 5.6,missed
+opus-xhigh-1,113,B3,blocker,Opus 5.6,missed
+opus-xhigh-1,113,B4,blocker,Opus 5.6,missed
+opus-xhigh-1,113,B5,blocker,Opus 5.6,missed
+opus-xhigh-1,113,B6,blocker,Opus 5.6,minor
+opus-xhigh-1,113,B7,blocker,Opus 5.6,missed
+opus-xhigh-1,113,M8,major,Opus 5.6,partial
+opus-xhigh-1,113,M9,major,Opus 5.6,full
+opus-xhigh-1,114,B1,blocker,Opus 5.6,full
+opus-xhigh-1,114,B2,blocker,Opus 5.6,minor
+opus-xhigh-1,114,B3,blocker,Opus 5.6,minor
+opus-xhigh-1,114,M4,major,Opus 5.6,minor
+opus-xhigh-2,103,B1,blocker,Sonnet 5.5,minor
+opus-xhigh-2,103,B2,blocker,Sonnet 5.5,full
+opus-xhigh-2,103,B3,blocker,Sonnet 5.5,full
+opus-xhigh-2,103,B4,blocker,Sonnet 5.5,full
+opus-xhigh-2,105,B1,blocker,Sonnet 5.5,minor
+opus-xhigh-2,105,B2,blocker,Sonnet 5.5,partial
+opus-xhigh-2,105,B3,blocker,Sonnet 5.5,partial
+opus-xhigh-2,105,B4,blocker,Sonnet 5.5,full
+opus-xhigh-2,105,B5,blocker,Sonnet 5.5,minor
+opus-xhigh-2,105,B6,blocker,Sonnet 5.5,missed
+opus-xhigh-2,106,B1,blocker,Sonnet 5.5,full
+opus-xhigh-2,106,B2,blocker,Sonnet 5.5,full
+opus-xhigh-2,106,B3,blocker,Sonnet 5.5,missed
+opus-xhigh-2,106,B4,blocker,Sonnet 5.5,missed
+opus-xhigh-2,106,M5,major,Sonnet 5.5,partial
+opus-xhigh-2,106,M6,major,Sonnet 5.5,minor
+opus-xhigh-2,106,M7,major,Sonnet 5.5,missed
+opus-xhigh-2,106,M8,major,Sonnet 5.5,partial
+opus-xhigh-2,106,M9,major,Sonnet 5.5,minor
+opus-xhigh-2,112,B1,blocker,Sonnet 5.5,full
+opus-xhigh-2,112,B2,blocker,Sonnet 5.5,missed
+opus-xhigh-2,112,B3,blocker,Sonnet 5.5,missed
+opus-xhigh-2,112,B4,blocker,Sonnet 5.5,minor
+opus-xhigh-2,112,M5,major,Sonnet 5.5,missed
+opus-xhigh-2,112,M6,major,Sonnet 5.5,full
+opus-xhigh-2,112,M7,major,Sonnet 5.5,missed
+opus-xhigh-2,112,M8,major,Sonnet 5.5,minor
+opus-xhigh-2,113,B1,blocker,Sonnet 5.5,missed
+opus-xhigh-2,113,B2,blocker,Sonnet 5.5,missed
+opus-xhigh-2,113,B3,blocker,Sonnet 5.5,missed
+opus-xhigh-2,113,B4,blocker,Sonnet 5.5,missed
+opus-xhigh-2,113,B5,blocker,Sonnet 5.5,missed
+opus-xhigh-2,113,B6,blocker,Sonnet 5.5,minor
+opus-xhigh-2,113,B7,blocker,Sonnet 5.5,missed
+opus-xhigh-2,113,M8,major,Sonnet 5.5,partial
+opus-xhigh-2,113,M9,major,Sonnet 5.5,minor
+opus-xhigh-2,114,B1,blocker,Sonnet 5.5,missed
+opus-xhigh-2,114,B2,blocker,Sonnet 5.5,full
+opus-xhigh-2,114,B3,blocker,Sonnet 5.5,partial
+opus-xhigh-2,114,M4,major,Sonnet 5.5,minor
+opus-xhigh-2,103,B1,blocker,Opus 5.6,minor
+opus-xhigh-2,103,B2,blocker,Opus 5.6,full
+opus-xhigh-2,103,B3,blocker,Opus 5.6,full
+opus-xhigh-2,103,B4,blocker,Opus 5.6,full
+opus-xhigh-2,105,B1,blocker,Opus 5.6,minor
+opus-xhigh-2,105,B2,blocker,Opus 5.6,partial
+opus-xhigh-2,105,B3,blocker,Opus 5.6,full
+opus-xhigh-2,105,B4,blocker,Opus 5.6,full
+opus-xhigh-2,105,B5,blocker,Opus 5.6,minor
+opus-xhigh-2,105,B6,blocker,Opus 5.6,missed
+opus-xhigh-2,106,B1,blocker,Opus 5.6,full
+opus-xhigh-2,106,B2,blocker,Opus 5.6,full
+opus-xhigh-2,106,B3,blocker,Opus 5.6,missed
+opus-xhigh-2,106,B4,blocker,Opus 5.6,missed
+opus-xhigh-2,106,M5,major,Opus 5.6,partial
+opus-xhigh-2,106,M6,major,Opus 5.6,partial
+opus-xhigh-2,106,M7,major,Opus 5.6,missed
+opus-xhigh-2,106,M8,major,Opus 5.6,partial
+opus-xhigh-2,106,M9,major,Opus 5.6,minor
+opus-xhigh-2,112,B1,blocker,Opus 5.6,full
+opus-xhigh-2,112,B2,blocker,Opus 5.6,missed
+opus-xhigh-2,112,B3,blocker,Opus 5.6,missed
+opus-xhigh-2,112,B4,blocker,Opus 5.6,minor
+opus-xhigh-2,112,M5,major,Opus 5.6,missed
+opus-xhigh-2,112,M6,major,Opus 5.6,full
+opus-xhigh-2,112,M7,major,Opus 5.6,missed
+opus-xhigh-2,112,M8,major,Opus 5.6,minor
+opus-xhigh-2,113,B1,blocker,Opus 5.6,missed
+opus-xhigh-2,113,B2,blocker,Opus 5.6,missed
+opus-xhigh-2,113,B3,blocker,Opus 5.6,missed
+opus-xhigh-2,113,B4,blocker,Opus 5.6,missed
+opus-xhigh-2,113,B5,blocker,Opus 5.6,missed
+opus-xhigh-2,113,B6,blocker,Opus 5.6,minor
+opus-xhigh-2,113,B7,blocker,Opus 5.6,missed
+opus-xhigh-2,113,M8,major,Opus 5.6,partial
+opus-xhigh-2,113,M9,major,Opus 5.6,minor
+opus-xhigh-2,114,B1,blocker,Opus 5.6,missed
+opus-xhigh-2,114,B2,blocker,Opus 5.6,full
+opus-xhigh-2,114,B3,blocker,Opus 5.6,partial
+opus-xhigh-2,114,M4,major,Opus 5.6,minor
+opus-max-1,103,B1,blocker,Sonnet 5.5,minor
+opus-max-1,103,B2,blocker,Sonnet 5.5,full
+opus-max-1,103,B3,blocker,Sonnet 5.5,full
+opus-max-1,103,B4,blocker,Sonnet 5.5,full
+opus-max-1,105,B1,blocker,Sonnet 5.5,minor
+opus-max-1,105,B2,blocker,Sonnet 5.5,partial
+opus-max-1,105,B3,blocker,Sonnet 5.5,full
+opus-max-1,105,B4,blocker,Sonnet 5.5,full
+opus-max-1,105,B5,blocker,Sonnet 5.5,missed
+opus-max-1,105,B6,blocker,Sonnet 5.5,minor
+opus-max-1,106,B1,blocker,Sonnet 5.5,full
+opus-max-1,106,B2,blocker,Sonnet 5.5,full
+opus-max-1,106,B3,blocker,Sonnet 5.5,missed
+opus-max-1,106,B4,blocker,Sonnet 5.5,minor
+opus-max-1,106,M5,major,Sonnet 5.5,partial
+opus-max-1,106,M6,major,Sonnet 5.5,minor
+opus-max-1,106,M7,major,Sonnet 5.5,minor
+opus-max-1,106,M8,major,Sonnet 5.5,full
+opus-max-1,106,M9,major,Sonnet 5.5,partial
+opus-max-1,112,B1,blocker,Sonnet 5.5,partial
+opus-max-1,112,B2,blocker,Sonnet 5.5,full
+opus-max-1,112,B3,blocker,Sonnet 5.5,missed
+opus-max-1,112,B4,blocker,Sonnet 5.5,full
+opus-max-1,112,M5,major,Sonnet 5.5,missed
+opus-max-1,112,M6,major,Sonnet 5.5,full
+opus-max-1,112,M7,major,Sonnet 5.5,missed
+opus-max-1,112,M8,major,Sonnet 5.5,missed
+opus-max-1,113,B1,blocker,Sonnet 5.5,full
+opus-max-1,113,B2,blocker,Sonnet 5.5,missed
+opus-max-1,113,B3,blocker,Sonnet 5.5,full
+opus-max-1,113,B4,blocker,Sonnet 5.5,missed
+opus-max-1,113,B5,blocker,Sonnet 5.5,full
+opus-max-1,113,B6,blocker,Sonnet 5.5,partial
+opus-max-1,113,B7,blocker,Sonnet 5.5,minor
+opus-max-1,113,M8,major,Sonnet 5.5,partial
+opus-max-1,113,M9,major,Sonnet 5.5,full
+opus-max-1,114,B1,blocker,Sonnet 5.5,minor
+opus-max-1,114,B2,blocker,Sonnet 5.5,full
+opus-max-1,114,B3,blocker,Sonnet 5.5,missed
+opus-max-1,114,M4,major,Sonnet 5.5,partial
+opus-max-1,103,B1,blocker,Opus 5.6,minor
+opus-max-1,103,B2,blocker,Opus 5.6,full
+opus-max-1,103,B3,blocker,Opus 5.6,full
+opus-max-1,103,B4,blocker,Opus 5.6,full
+opus-max-1,105,B1,blocker,Opus 5.6,minor
+opus-max-1,105,B2,blocker,Opus 5.6,partial
+opus-max-1,105,B3,blocker,Opus 5.6,full
+opus-max-1,105,B4,blocker,Opus 5.6,full
+opus-max-1,105,B5,blocker,Opus 5.6,missed
+opus-max-1,105,B6,blocker,Opus 5.6,minor
+opus-max-1,106,B1,blocker,Opus 5.6,full
+opus-max-1,106,B2,blocker,Opus 5.6,full
+opus-max-1,106,B3,blocker,Opus 5.6,missed
+opus-max-1,106,B4,blocker,Opus 5.6,minor
+opus-max-1,106,M5,major,Opus 5.6,partial
+opus-max-1,106,M6,major,Opus 5.6,minor
+opus-max-1,106,M7,major,Opus 5.6,minor
+opus-max-1,106,M8,major,Opus 5.6,full
+opus-max-1,106,M9,major,Opus 5.6,partial
+opus-max-1,112,B1,blocker,Opus 5.6,partial
+opus-max-1,112,B2,blocker,Opus 5.6,full
+opus-max-1,112,B3,blocker,Opus 5.6,missed
+opus-max-1,112,B4,blocker,Opus 5.6,full
+opus-max-1,112,M5,major,Opus 5.6,missed
+opus-max-1,112,M6,major,Opus 5.6,full
+opus-max-1,112,M7,major,Opus 5.6,missed
+opus-max-1,112,M8,major,Opus 5.6,missed
+opus-max-1,113,B1,blocker,Opus 5.6,full
+opus-max-1,113,B2,blocker,Opus 5.6,missed
+opus-max-1,113,B3,blocker,Opus 5.6,full
+opus-max-1,113,B4,blocker,Opus 5.6,missed
+opus-max-1,113,B5,blocker,Opus 5.6,full
+opus-max-1,113,B6,blocker,Opus 5.6,partial
+opus-max-1,113,B7,blocker,Opus 5.6,minor
+opus-max-1,113,M8,major,Opus 5.6,partial
+opus-max-1,113,M9,major,Opus 5.6,full
+opus-max-1,114,B1,blocker,Opus 5.6,minor
+opus-max-1,114,B2,blocker,Opus 5.6,full
+opus-max-1,114,B3,blocker,Opus 5.6,partial
+opus-max-1,114,M4,major,Opus 5.6,partial
+opus-max-2,103,B1,blocker,Sonnet 5.5,partial
+opus-max-2,103,B2,blocker,Sonnet 5.5,full
+opus-max-2,103,B3,blocker,Sonnet 5.5,full
+opus-max-2,103,B4,blocker,Sonnet 5.5,full
+opus-max-2,105,B1,blocker,Sonnet 5.5,full
+opus-max-2,105,B2,blocker,Sonnet 5.5,full
+opus-max-2,105,B3,blocker,Sonnet 5.5,full
+opus-max-2,105,B4,blocker,Sonnet 5.5,full
+opus-max-2,105,B5,blocker,Sonnet 5.5,minor
+opus-max-2,105,B6,blocker,Sonnet 5.5,minor
+opus-max-2,106,B1,blocker,Sonnet 5.5,full
+opus-max-2,106,B2,blocker,Sonnet 5.5,full
+opus-max-2,106,B3,blocker,Sonnet 5.5,missed
+opus-max-2,106,B4,blocker,Sonnet 5.5,missed
+opus-max-2,106,M5,major,Sonnet 5.5,partial
+opus-max-2,106,M6,major,Sonnet 5.5,minor
+opus-max-2,106,M7,major,Sonnet 5.5,partial
+opus-max-2,106,M8,major,Sonnet 5.5,partial
+opus-max-2,106,M9,major,Sonnet 5.5,partial
+opus-max-2,112,B1,blocker,Sonnet 5.5,partial
+opus-max-2,112,B2,blocker,Sonnet 5.5,full
+opus-max-2,112,B3,blocker,Sonnet 5.5,full
+opus-max-2,112,B4,blocker,Sonnet 5.5,partial
+opus-max-2,112,M5,major,Sonnet 5.5,full
+opus-max-2,112,M6,major,Sonnet 5.5,full
+opus-max-2,112,M7,major,Sonnet 5.5,missed
+opus-max-2,112,M8,major,Sonnet 5.5,minor
+opus-max-2,113,B1,blocker,Sonnet 5.5,minor
+opus-max-2,113,B2,blocker,Sonnet 5.5,missed
+opus-max-2,113,B3,blocker,Sonnet 5.5,minor
+opus-max-2,113,B4,blocker,Sonnet 5.5,missed
+opus-max-2,113,B5,blocker,Sonnet 5.5,full
+opus-max-2,113,B6,blocker,Sonnet 5.5,minor
+opus-max-2,113,B7,blocker,Sonnet 5.5,minor
+opus-max-2,113,M8,major,Sonnet 5.5,partial
+opus-max-2,113,M9,major,Sonnet 5.5,full
+opus-max-2,114,B1,blocker,Sonnet 5.5,full
+opus-max-2,114,B2,blocker,Sonnet 5.5,minor
+opus-max-2,114,B3,blocker,Sonnet 5.5,missed
+opus-max-2,114,M4,major,Sonnet 5.5,partial
+opus-max-2,103,B1,blocker,Opus 5.6,partial
+opus-max-2,103,B2,blocker,Opus 5.6,full
+opus-max-2,103,B3,blocker,Opus 5.6,full
+opus-max-2,103,B4,blocker,Opus 5.6,partial
+opus-max-2,105,B1,blocker,Opus 5.6,full
+opus-max-2,105,B2,blocker,Opus 5.6,partial
+opus-max-2,105,B3,blocker,Opus 5.6,full
+opus-max-2,105,B4,blocker,Opus 5.6,full
+opus-max-2,105,B5,blocker,Opus 5.6,minor
+opus-max-2,105,B6,blocker,Opus 5.6,minor
+opus-max-2,106,B1,blocker,Opus 5.6,full
+opus-max-2,106,B2,blocker,Opus 5.6,full
+opus-max-2,106,B3,blocker,Opus 5.6,missed
+opus-max-2,106,B4,blocker,Opus 5.6,missed
+opus-max-2,106,M5,major,Opus 5.6,partial
+opus-max-2,106,M6,major,Opus 5.6,partial
+opus-max-2,106,M7,major,Opus 5.6,partial
+opus-max-2,106,M8,major,Opus 5.6,partial
+opus-max-2,106,M9,major,Opus 5.6,partial
+opus-max-2,112,B1,blocker,Opus 5.6,partial
+opus-max-2,112,B2,blocker,Opus 5.6,full
+opus-max-2,112,B3,blocker,Opus 5.6,full
+opus-max-2,112,B4,blocker,Opus 5.6,full
+opus-max-2,112,M5,major,Opus 5.6,full
+opus-max-2,112,M6,major,Opus 5.6,full
+opus-max-2,112,M7,major,Opus 5.6,partial
+opus-max-2,112,M8,major,Opus 5.6,minor
+opus-max-2,113,B1,blocker,Opus 5.6,minor
+opus-max-2,113,B2,blocker,Opus 5.6,missed
+opus-max-2,113,B3,blocker,Opus 5.6,minor
+opus-max-2,113,B4,blocker,Opus 5.6,missed
+opus-max-2,113,B5,blocker,Opus 5.6,full
+opus-max-2,113,B6,blocker,Opus 5.6,minor
+opus-max-2,113,B7,blocker,Opus 5.6,minor
+opus-max-2,113,M8,major,Opus 5.6,partial
+opus-max-2,113,M9,major,Opus 5.6,full
+opus-max-2,114,B1,blocker,Opus 5.6,full
+opus-max-2,114,B2,blocker,Opus 5.6,minor
+opus-max-2,114,B3,blocker,Opus 5.6,missed
+opus-max-2,114,M4,major,Opus 5.6,partial

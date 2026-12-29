@@ -1,0 +1,55 @@
+model,prompt,task,hidden_passed,hidden_total,fair_passed,fair_total,real_client_passed,minutes,time_limit_reached,cost_usd
+Claude Opus 5.6,brief,pydantic-ai,10,10,4,4,,6.59,no,1.038796
+Claude Opus 5.6,brief,any-llm,7,7,,,4,3.09,no,1.117163
+Claude Opus 5.6,brief,deepagents,10,10,5,5,,7.16,no,1.084781
+Claude Opus 5.6,brief,run-checker,62,62,,,,46.07,no,5.241146
+Claude Opus 5.6,brief,link-scanner,114,114,,,,10.95,no,2.390491
+Claude Opus 5.6,brief,text-cleanup,44,44,,,,8.43,no,3.013751
+Claude Sonnet 5.6,brief,pydantic-ai,10,10,4,4,,2.61,no,0.520667
+Claude Sonnet 5.6,brief,any-llm,7,7,,,4,6.18,no,0.673297
+Claude Sonnet 5.6,brief,deepagents,10,10,5,5,,5.97,no,0.546431
+Claude Sonnet 5.6,brief,run-checker,62,62,,,,60.00,yes,
+Claude Sonnet 5.6,brief,link-scanner,114,114,,,,31.24,no,1.614498
+Claude Sonnet 5.6,brief,text-cleanup,44,44,,,,33.24,no,2.338520
+Claude Haiku 5.5,brief,pydantic-ai,10,10,4,4,,4.84,no,0.054321
+Claude Haiku 5.5,brief,any-llm,7,7,,,1,21.41,no,0.141808
+Claude Haiku 5.5,brief,deepagents,10,10,5,5,,3.83,no,0.050505
+Claude Haiku 5.5,brief,run-checker,62,62,,,,60.00,yes,
+Claude Haiku 5.5,brief,link-scanner,114,114,,,,28.59,no,1.755017
+Claude Haiku 5.5,brief,text-cleanup,44,44,,,,42.23,no,1.539420
+DeepSeek V4.1 Flash,brief,pydantic-ai,10,10,4,4,,5.55,no,0.091439
+DeepSeek V4.1 Flash,brief,any-llm,7,7,,,1,10.41,no,0.065960
+DeepSeek V4.1 Flash,brief,deepagents,10,10,5,5,,3.63,no,0.072492
+DeepSeek V4.1 Flash,brief,run-checker,61,62,,,,59.60,no,0.817989
+DeepSeek V4.1 Flash,brief,link-scanner,114,114,,,,15.51,no,0.255633
+DeepSeek V4.1 Flash,brief,text-cleanup,44,44,,,,12.29,no,0.235874
+Hy4 Flash,brief,pydantic-ai,10,10,4,4,,8.81,no,0.039328
+Hy4 Flash,brief,any-llm,7,7,,,1,16.52,no,0.033267
+Hy4 Flash,brief,deepagents,10,10,5,5,,5.93,no,0.023337
+Hy4 Flash,brief,run-checker,62,62,,,,54.88,no,0.197178
+Hy4 Flash,brief,link-scanner,111,114,,,,19.00,no,0.076921
+Hy4 Flash,brief,text-cleanup,44,44,,,,28.41,no,0.075009
+SubQ Savant 1.4,brief,pydantic-ai,10,10,4,4,,4.95,no,0.026722
+SubQ Savant 1.4,brief,any-llm,7,7,,,1,18.10,no,0.033766
+SubQ Savant 1.4,brief,deepagents,10,10,5,5,,6.95,no,0.063472
+SubQ Savant 1.4,brief,run-checker,59,62,,,,55.70,no,0.573924
+SubQ Savant 1.4,brief,link-scanner,111,114,,,,17.59,no,0.130913
+SubQ Savant 1.4,brief,text-cleanup,44,44,,,,22.36,no,0.156259
+Claude Opus 5.6,issue,pydantic-ai,8,10,4,4,,2.96,no,0.987896
+Claude Opus 5.6,issue,any-llm,7,7,,,4,9.90,no,1.308818
+Claude Opus 5.6,issue,deepagents,6,10,5,5,,2.53,no,0.512519
+Claude Sonnet 5.6,issue,pydantic-ai,8,10,4,4,,4.13,no,0.610783
+Claude Sonnet 5.6,issue,any-llm,1,7,,,4,9.35,no,0.587885
+Claude Sonnet 5.6,issue,deepagents,6,10,5,5,,2.15,no,0.207248
+Claude Haiku 5.5,issue,pydantic-ai,9,10,4,4,,8.03,no,0.155549
+Claude Haiku 5.5,issue,any-llm,0,7,,,4,28.80,no,0.106279
+Claude Haiku 5.5,issue,deepagents,5,10,5,5,,1.69,no,0.016381
+DeepSeek V4.1 Flash,issue,pydantic-ai,5,10,4,4,,6.89,no,0.278145
+DeepSeek V4.1 Flash,issue,any-llm,6,7,,,3,14.28,no,0.094981
+DeepSeek V4.1 Flash,issue,deepagents,6,10,5,5,,3.32,no,0.033294
+Hy4 Flash,issue,pydantic-ai,5,10,4,4,,60.00,yes,0.074004
+Hy4 Flash,issue,any-llm,7,7,,,4,15.93,no,0.027040
+Hy4 Flash,issue,deepagents,6,10,5,5,,9.11,no,0.017469
+SubQ Savant 1.4,issue,pydantic-ai,5,10,4,4,,10.27,no,0.099002
+SubQ Savant 1.4,issue,any-llm,7,7,,,4,14.51,no,0.033592
+SubQ Savant 1.4,issue,deepagents,6,10,5,5,,5.11,no,0.025632

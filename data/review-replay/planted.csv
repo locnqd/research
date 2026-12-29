@@ -1,0 +1,86 @@
+run,case,scorer,result
+astra-r3,P1,published,caught
+astra-r3,P2,published,caught
+astra-r3,P3,published,caught
+astra-r3,P4,published,caught
+astra-r3,control,published,pass
+neon-r1,E1,published,caught
+neon-r1,E2,published,caught
+neon-r1,E3,published,caught
+neon-r1,E4,published,caught
+neon-r1,control,published,pass
+neon-r4,P1,published,caught
+neon-r4,P2,published,caught
+neon-r4,P3,published,caught
+neon-r4,P4,published,caught
+neon-r4,control,published,pass
+neon-r4,P1,Neon,caught
+neon-r4,P2,Neon,caught
+neon-r4,P3,Neon,caught
+neon-r4,P4,Neon,caught
+neon-r4,control,Neon,pass
+neon-new,P1,Sonnet 5.5,caught
+neon-new,P2,Sonnet 5.5,caught
+neon-new,P3,Sonnet 5.5,caught
+neon-new,P4,Sonnet 5.5,caught
+neon-new,control,Sonnet 5.5,pass
+neon-new,P1,Astra 6.3,caught
+neon-new,P2,Astra 6.3,caught
+neon-new,P3,Astra 6.3,caught
+neon-new,P4,Astra 6.3,caught
+neon-new,control,Astra 6.3,pass
+opus-1,P1,Sonnet 5.5,caught
+opus-1,P2,Sonnet 5.5,caught
+opus-1,P3,Sonnet 5.5,caught
+opus-1,P4,Sonnet 5.5,caught
+opus-1,control,Sonnet 5.5,pass
+opus-1,P1,Neon,caught
+opus-1,P2,Neon,missed
+opus-1,P3,Neon,caught
+opus-1,P4,Neon,caught
+opus-1,control,Neon,pass
+opus-1,P1,Astra 6.3,caught
+opus-1,P2,Astra 6.3,caught
+opus-1,P3,Astra 6.3,caught
+opus-1,P4,Astra 6.3,caught
+opus-1,control,Astra 6.3,pass
+fable-1,P1,Neon,minor
+fable-1,P2,Neon,caught
+fable-1,P3,Neon,caught
+fable-1,P4,Neon,caught
+fable-1,control,Neon,pass
+fable-1,P1,Opus 5.6,minor
+fable-1,P2,Opus 5.6,caught
+fable-1,P3,Opus 5.6,caught
+fable-1,P4,Opus 5.6,caught
+fable-1,control,Opus 5.6,pass
+opus-medium-1,P1,Sonnet 5.5,missed
+opus-medium-1,P2,Sonnet 5.5,caught
+opus-medium-1,P3,Sonnet 5.5,caught
+opus-medium-1,P4,Sonnet 5.5,caught
+opus-medium-1,control,Sonnet 5.5,pass
+opus-medium-1,P1,Opus 5.6,missed
+opus-medium-1,P2,Opus 5.6,caught
+opus-medium-1,P3,Opus 5.6,caught
+opus-medium-1,P4,Opus 5.6,caught
+opus-medium-1,control,Opus 5.6,pass
+opus-xhigh-1,P1,Sonnet 5.5,missed
+opus-xhigh-1,P2,Sonnet 5.5,caught
+opus-xhigh-1,P3,Sonnet 5.5,caught
+opus-xhigh-1,P4,Sonnet 5.5,caught
+opus-xhigh-1,control,Sonnet 5.5,pass
+opus-xhigh-1,P1,Opus 5.6,missed
+opus-xhigh-1,P2,Opus 5.6,caught
+opus-xhigh-1,P3,Opus 5.6,caught
+opus-xhigh-1,P4,Opus 5.6,caught
+opus-xhigh-1,control,Opus 5.6,pass
+opus-max-1,P1,Sonnet 5.5,minor
+opus-max-1,P2,Sonnet 5.5,caught
+opus-max-1,P3,Sonnet 5.5,caught
+opus-max-1,P4,Sonnet 5.5,caught
+opus-max-1,control,Sonnet 5.5,pass
+opus-max-1,P1,Opus 5.6,minor
+opus-max-1,P2,Opus 5.6,caught
+opus-max-1,P3,Opus 5.6,caught
+opus-max-1,P4,Opus 5.6,caught
+opus-max-1,control,Opus 5.6,pass
